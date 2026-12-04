@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f1eb">
+  <meta name="description" content="Moon Light Beauty Center — Kütahya'da güzellik ve bakım uygulamaları. WhatsApp ön görüşme talebinizi oluşturun.">
+  <title>Moon Light Beauty Center | Kütahya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--cream:#f7f1eb;--paper:#fffdfa;--ink:#302923;--muted:#81756b;--gold:#b18a67;--rose:#d8bca9;--line:#e9ddd2;--dark:#42352e}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif}
+    a{color:inherit;text-decoration:none} button,input,select,textarea{font:inherit}
+    .topbar{padding:10px 5vw;text-align:center;background:#4a3b33;color:#f8eee5;font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+    header{position:sticky;top:0;z-index:10;background:rgba(247,241,235,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{max-width:1180px;margin:auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px}.brand-logo{display:block;width:190px;height:auto;max-height:54px;object-fit:contain}.moon{width:39px;height:39px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:25px}
+    .brandname{font-family:"Cormorant Garamond",serif;font-size:23px;letter-spacing:.13em;line-height:1}.brandname small{display:block;font:9px "DM Sans",sans-serif;letter-spacing:.32em;color:var(--muted);margin-top:5px}
+    nav{display:flex;gap:25px;font-size:12px;color:#65594f}nav a:hover{color:var(--gold)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--dark);color:#fffaf5;border:1px solid var(--dark);padding:13px 21px;border-radius:2px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;transition:.2s;cursor:pointer}
+    .nav-cta:hover,.btn:hover{background:var(--gold);border-color:var(--gold)}
+    .hero{max-width:1180px;margin:0 auto;padding:60px 24px 76px;display:grid;grid-template-columns:1.02fr .98fr;gap:50px;align-items:center}
+    .eyebrow{font-size:10px;letter-spacing:.27em;text-transform:uppercase;color:var(--gold);font-weight:700}
+    h1,h2,h3{font-family:"Cormorant Garamond",serif;font-weight:500}
+    h1{font-size:clamp(48px,6.2vw,82px);line-height:.96;margin:22px 0;color:#3b3029}
+    h1 em{font-style:normal;color:var(--gold)}
+    .hero p{max-width:460px;color:var(--muted);line-height:1.9;font-size:14px;margin:22px 0 30px}
+    .hero-actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap}.textlink{font-size:12px;border-bottom:1px solid var(--gold);padding-bottom:5px;color:#5e5046}
+    .hero-image{min-height:500px;position:relative;background:#2b2521;overflow:hidden}
+    .hero-image video{width:100%;height:500px;object-fit:cover;object-position:center 42%;display:block;background:#2b2521}
+    .hero-image:after{content:"";position:absolute;inset:18px;border:1px solid rgba(255,255,255,.65);pointer-events:none}
+    .video-sound{position:absolute;right:30px;bottom:25px;z-index:3;border:1px solid #ffffffaa;background:#302923bb;color:#fff;padding:10px 14px;font-size:11px;cursor:pointer;letter-spacing:.06em}
+    .image-note{position:absolute;bottom:35px;left:-18px;background:var(--paper);padding:18px 23px;box-shadow:0 10px 35px #4a35251a;z-index:2}
+    .image-note strong{display:block;font:22px "Cormorant Garamond",serif}.image-note span{font-size:9px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase}
+    section{padding:78px 24px}.section-inner{max-width:1180px;margin:auto}.center{text-align:center}.section-title{font-size:clamp(38px,4vw,54px);margin:13px 0}.section-sub{color:var(--muted);font-size:13px;line-height:1.8;max-width:560px;margin:0 auto}
+    .services{background:var(--paper)}.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:42px}
+    .service{background:#f8f3ee;border:1px solid var(--line);padding:25px 22px;min-height:170px;transition:.25s}
+    .service:hover{transform:translateY(-4px);border-color:var(--rose);box-shadow:0 12px 30px #4a35250d}
+    .service-gallery{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 18px}.service-gallery img{display:block;width:100%;height:190px;object-fit:cover;border-radius:2px}.service .num{font:italic 18px "Cormorant Garamond",serif;color:var(--gold)}.service h3{font-size:25px;margin:16px 0 8px}.service p{font-size:11px;color:var(--muted);line-height:1.7;margin:0}
+    .about{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:center}
+    .about-art{min-height:380px;background:linear-gradient(145deg,#e7d8cb,#c3a995);display:grid;place-items:center;position:relative}
+    .about-art:before{content:"";position:absolute;inset:18px;border:1px solid rgba(255,255,255,.8)}
+    .about-art span{font:clamp(65px,10vw,120px) "Cormorant Garamond",serif;color:#fff8f0;text-shadow:0 3px 20px #745b4c44}.about-logo{width:min(82%,560px);height:auto;display:block;padding:24px 20px;background:rgba(255,255,255,.88);border:1px solid rgba(255,255,255,.9);box-shadow:0 12px 35px rgba(75,53,42,.12);position:relative;z-index:1}
+    .about-copy h2{font-size:52px;line-height:1.02;margin:14px 0 20px}.about-copy p{font-size:13px;line-height:2;color:var(--muted)}
+    .booking{background:#e9ded4}.booking-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:start}
+    .booking-copy h2{font-size:54px;line-height:1;margin:15px 0}.booking-copy p{font-size:13px;color:#76695f;line-height:1.9}.booking-details{margin-top:30px;font-size:12px;line-height:2.2;color:#5f5147}
+    form{background:var(--paper);padding:34px;box-shadow:0 18px 45px #49372a10}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}.field{display:flex;flex-direction:column;gap:8px}.field.full{grid-column:1/-1}
+    label{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:#76695f}
+    input,select,textarea{width:100%;border:1px solid var(--line);background:#fffdfa;padding:13px 12px;color:var(--ink);outline:none;border-radius:0;font-size:12px}
+    input:focus,select:focus,textarea:focus{border-color:var(--gold)}textarea{resize:vertical;min-height:85px}
+    .form-foot{font-size:10px;color:var(--muted);line-height:1.6;margin:16px 0}.submit{width:100%;margin-top:5px}
+    .contact{background:var(--paper)}.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+    .contact-card{padding:25px;border:1px solid var(--line);text-align:center}.contact-card span{font-size:10px;color:var(--gold);letter-spacing:.2em;text-transform:uppercase}.contact-card strong{display:block;font:25px "Cormorant Garamond",serif;margin:12px 0 5px}.contact-card p{font-size:11px;color:var(--muted);line-height:1.7;margin:0}
+    footer{background:#42352e;color:#f5eae0;padding:30px 24px}.footer-inner{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.footer-brand{font:22px "Cormorant Garamond",serif;letter-spacing:.16em}.footer-small{font-size:10px;color:#c8b7a9}
+
+    .team-section{background:#fffdfa}.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;margin-top:42px}.team-card{position:relative;background:#f8f3ee;border:1px solid var(--line);padding:28px 24px;min-height:220px;transition:.25s}.team-card:hover{transform:translateY(-4px);border-color:var(--rose);box-shadow:0 12px 30px #4a35250d}.team-mark{width:48px;height:48px;border:1px solid #c9a98d;border-radius:50%;display:grid;place-items:center;color:#a77f5e;font:20px "Cormorant Garamond",serif;margin-bottom:22px;background:#fffaf5}.team-role{font-size:9px;letter-spacing:.19em;text-transform:uppercase;color:var(--gold);font-weight:700}.team-card h3{font-size:27px;line-height:1.05;margin:9px 0 8px}.team-card p{font-size:12px;line-height:1.8;color:var(--muted);margin:0}.team-card .team-desc{margin-top:10px}.team-note{margin:28px auto 0;max-width:600px;text-align:center;color:var(--muted);font-size:11px;line-height:1.8}
+    @media(max-width:800px){.team-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:520px){.team-grid{grid-template-columns:1fr}.team-card{min-height:0;padding:23px}}
+    .wa{position:fixed;right:22px;bottom:22px;z-index:20;background:#456b50;color:white;border-radius:50px;padding:14px 19px;font-size:11px;letter-spacing:.05em;box-shadow:0 8px 25px #0002}
+    @media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr;gap:30px;padding-top:42px}.hero-image,.hero-image video{height:360px;min-height:360px}.image-note{left:12px}.service-grid{grid-template-columns:repeat(2,1fr)}.about,.booking-layout{grid-template-columns:1fr;gap:35px}.about-art{min-height:280px}.contact-grid{grid-template-columns:1fr}.booking-copy h2{font-size:46px}}
+    @media(max-width:480px){.nav{padding:13px 17px}.nav-cta{padding:11px 12px;font-size:9px}.brand-logo{width:158px;max-height:48px}.brandname{font-size:20px}.hero{padding-left:19px;padding-right:19px}section{padding:60px 19px}.service-grid{gap:9px}.service{padding:18px 14px;min-height:155px}.service h3{font-size:22px}form{padding:22px 17px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero-image,.hero-image video{height:310px;min-height:310px}}
+  @media(max-width:700px){.service-gallery img{height:145px}}\n
+    .service{display:block;color:inherit}.detail-link{display:inline-block;margin-top:18px;color:var(--gold);font-size:10px;letter-spacing:.1em;text-transform:uppercase}.details{background:#f7f1eb}.detail-row{display:grid;grid-template-columns:.8fr 1.2fr;gap:45px;align-items:center;padding:55px 0;border-bottom:1px solid var(--line);scroll-margin-top:100px}.detail-row.reverse .detail-copy{order:2}.detail-row.reverse .detail-media{order:1}.detail-copy h2{font:500 clamp(36px,4vw,52px) "Cormorant Garamond",serif;margin:12px 0}.detail-copy p,.detail-copy li{font-size:13px;line-height:1.9;color:var(--muted)}.detail-copy ul{padding-left:18px;margin:15px 0 25px}.detail-media{display:grid;grid-template-columns:1fr 1fr;gap:10px}.detail-media img,.detail-media video{width:100%;height:250px;object-fit:cover;background:#2d2723}.detail-media video{object-fit:contain}.placeholder-media{min-height:250px}.placeholder-art{width:100%;min-height:250px;display:grid;place-content:center;text-align:center;background:linear-gradient(135deg,#dfcbbb,#9e7f69);color:#fff;font:34px "Cormorant Garamond",serif;letter-spacing:.12em}.placeholder-art small{font:10px "DM Sans",sans-serif;letter-spacing:.25em;margin-top:10px}.disclaimer{font-size:11px;color:var(--muted);line-height:1.8;padding:25px 0}.detail-row .btn{margin-top:4px}
+    @media(max-width:800px){.detail-row{grid-template-columns:1fr;gap:25px;padding:40px 0}.detail-row.reverse .detail-copy,.detail-row.reverse .detail-media{order:initial}.detail-media img,.detail-media video{height:190px}}
+  </style>
+</head>
+<body>
+  <div class="topbar">Kütahya’da güzelliğinize zarif bir dokunuş</div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#anasayfa" aria-label="Moon Light VIP Güzellik Merkezi ana sayfa"><img class="brand-logo" src="logo-moon-light-vip.webp" alt="Moon Light VIP Güzellik Merkezi logosu"></a>
+      <nav><a href="#anasayfa">Ana Sayfa</a><a href="#hizmetler">Hizmetler</a><a href="#hakkimizda">Hakkımızda</a><a href="#ekibimiz">Ekibimiz</a><a href="#iletisim">İletişim</a><a href="https://www.instagram.com/moonlighttvip/" target="_blank" rel="noopener">Instagram</a></nav>
+      <a class="nav-cta" href="#ön görüşme">Ön Görüşme</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="anasayfa">
+      <div>
+        <div class="eyebrow">Kendinize ayırdığınız en güzel zaman</div>
+        <h1>Güzelliğinizin<br><em>ışığını</em> keşfedin.</h1>
+        <p>Moon Light Beauty Center’da kendinize özel bakım deneyimiyle tanışın. Zarafet, özen ve güzellik bir arada.</p>
+        <div class="hero-actions"><a class="btn" href="#ön görüşme">WhatsApp'tan Ön Görüşme</a><a class="textlink" href="#hizmetler">Hizmetlerimizi keşfedin</a></div>
+      </div>
+      <div class="hero-image">
+        <video id="heroVideo" autoplay muted loop playsinline preload="metadata" aria-label="Moon Light VIP güzellik merkezi tanıtım videosu">
+          <source src="moon-light-tanitim.mp4" type="video/mp4">
+          Tarayıcınız video oynatmayı desteklemiyor.
+        </video>
+        <div class="image-note"><strong>Moon Light VIP</strong><span>Güzelliğinizin ışığı</span></div>
+        <button class="video-sound" id="soundToggle" type="button" aria-label="Videonun sesini aç">Sesi aç</button>
+      </div>
+    </section>
+
+    <section class="services" id="hizmetler">
+      <div class="section-inner">
+        <div class="center"><div class="eyebrow">Size özel bakım</div><h2 class="section-title">Hizmetlerimiz</h2><p class="section-sub">İhtiyaçlarınıza yönelik güzellik ve bakım uygulamalarımızı keşfedin. Hizmetler ve uygulama detayları hakkında bilgi almak için bizimle iletişime geçebilirsiniz.</p></div>
+        <div class="service-grid">
+          <a class="service" href="#lazer"><span class="num">01</span><h3>Lazer Epilasyon</h3><p>Uygulama detaylarını ve merak ettiklerinizi keşfedin.</p><span class="detail-link">Detayları incele ↗</span></a>
+          <a class="service" href="#cilt"><span class="num">02</span><h3>Cilt Bakımı</h3><p>Cildinizin ihtiyacına göre bakım seçenekleri.</p><span class="detail-link">Detayları incele ↗</span></a>
+          <a class="service" href="#bolgesel"><span class="num">03</span><h3>Bölgesel İncelme</h3><p>Vücut bakımına yönelik kişisel uygulamalar.</p><span class="detail-link">Detayları incele ↗</span></a>
+          <a class="service" href="#g5"><span class="num">04</span><h3>G5 Masajı</h3><p>Vücut bakım rutininize eşlik eden masaj.</p><span class="detail-link">Detayları incele ↗</span></a>
+          <a class="service" href="#protez"><span class="num">05</span><h3>Protez Tırnak</h3><p>Ellerinize zarif ve bakımlı bir görünüm.</p><span class="detail-link">Detayları incele ↗</span></a>
+          <a class="service" href="#kalici"><span class="num">06</span><h3>Kalıcı Makyaj</h3><p>Kaş ve dudak uygulamalarını keşfedin.</p><span class="detail-link">Detayları incele ↗</span></a>
+          <a class="service" href="#sac"><span class="num">07</span><h3>Saç Bakımı</h3><p>Saç ve saç derisine yönelik bakım.</p><span class="detail-link">Detayları incele ↗</span></a>
+          <a class="service" href="#beyazlatma"><span class="num">08</span><h3>Cilt ve Bölgesel Beyazlatma</h3><p>Uygunluk ve bakım süreci hakkında bilgi alın.</p><span class="detail-link">Detayları incele ↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="details" id="islem-detaylari">
+      <div class="section-inner">
+        <div class="center"><div class="eyebrow">Moon Light VIP deneyimi</div><h2 class="section-title">İşlem detayları</h2><p class="section-sub">Her uygulama öncesinde ihtiyaçlarınız ve beklentileriniz değerlendirilir. Size uygun işlem ve bakım planı için bizimle iletişime geçebilirsiniz.</p></div>
+        <article class="detail-row" id="lazer"><div class="detail-copy"><div class="eyebrow">01 · Pürüzsüzlük rutini</div><h2>Lazer Epilasyon</h2><p>İstenmeyen tüylerin görünümünü azaltmaya yönelik lazer epilasyon uygulaması. Uygulama planı; cilt tonu, kıl yapısı ve kişisel ihtiyaçlar değerlendirilerek belirlenir.</p><ul><li>Tüy yoğunluğunun zaman içinde azalmasını hedefler.</li><li>Kişiye ve bölgeye göre seans planlaması yapılır.</li><li>İşlem öncesi cilt ve kıl yapısı değerlendirilir.</li></ul><a class="btn" href="https://wa.me/905305160343?text=Merhaba%2C%20lazer%20epilasyon%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Lazer epilasyon için bilgi alın</a></div><div class="detail-media"><img src="images/lazer-epilasyon-1.jpeg" alt="Lazer epilasyon uygulaması"><img src="images/lazer-epilasyon-2.jpeg" alt="Lazer epilasyon cihazı uygulama detayı"><video controls playsinline preload="metadata"><source src="lazer-uygulama-video-1.mp4" type="video/mp4"></video><video controls playsinline preload="metadata"><source src="lazer-uygulama-video-2.mp4" type="video/mp4"></video></div></article>
+        <article class="detail-row reverse" id="cilt"><div class="detail-copy"><div class="eyebrow">02 · Işıltılı bakım</div><h2>Cilt Bakımı</h2><p>Cildin ihtiyaçlarına göre planlanan bakım uygulamalarıyla daha temiz, nemli ve canlı görünen bir cilt görünümünü desteklemeyi amaçlıyoruz.</p><ul><li>Cilt yüzeyindeki kir ve birikimlerin arındırılmasına yardımcı olur.</li><li>Cildin nemli ve bakımlı hissedilmesini destekler.</li><li>Ürün ve uygulama seçimi cilt tipine göre yapılır.</li></ul><a class="btn" href="https://wa.me/905305160343?text=Merhaba%2C%20cilt%20bak%C4%B1m%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Cilt bakımı için bilgi alın</a></div><div class="detail-media"><img src="images/cilt-bakimi-uygulama.jpeg" alt="Cilt bakımı uygulaması"><img src="images/cilt-bakimi-urunler-1.jpeg" alt="Cilt bakım ürünleri"><img src="images/cilt-bakimi-urunler-2.jpeg" alt="Cilt bakım serumları"></div></article>
+        <article class="detail-row" id="bolgesel"><div class="detail-copy"><div class="eyebrow">03 · Vücut bakım ritüeli</div><h2>Bölgesel İncelme</h2><p>Vücut hatlarının görünümüne yönelik cihaz destekli bakım uygulamaları. Kullanılan yöntem ve seans planı, kişinin beklentileri ve uygulama uygunluğu değerlendirilerek belirlenir.</p><ul><li>Belirli bölgelerin görünümüne odaklanan bakım yaklaşımı.</li><li>Kişiye özel seans ve uygulama planı.</li><li>Sağlıklı yaşam alışkanlıklarıyla birlikte değerlendirilir.</li></ul><a class="btn" href="https://wa.me/905305160343?text=Merhaba%2C%20b%C3%B6lgesel%20incelme%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Bölgesel incelme için bilgi alın</a></div><div class="detail-media"><img src="images/bolgesel-incelme-1.jpeg" alt="Bölgesel bakım uygulaması"><img src="images/bolgesel-incelme-2.jpeg" alt="Vücut bakım cihazı uygulaması"><img src="images/bolgesel-incelme-cihaz.jpeg" alt="Bölgesel incelme cihaz ekranı"></div></article>
+        <article class="detail-row reverse" id="g5"><div class="detail-copy"><div class="eyebrow">04 · Rahatlatıcı dokunuş</div><h2>G5 Masajı</h2><p>Ritmik mekanik masaj tekniğiyle uygulanan vücut bakım seansı. Uygulama bölgesi, süresi ve yoğunluğu kişinin konforu dikkate alınarak planlanır.</p><ul><li>Masaj ve rahatlama rutininin bir parçası olabilir.</li><li>Uygulama yoğunluğu kişisel konfora göre ayarlanır.</li><li>Uygunluk bilgisi ön görüşmede değerlendirilir.</li></ul><a class="btn" href="https://wa.me/905305160343?text=Merhaba%2C%20G5%20masaj%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">G5 masajı için bilgi alın</a></div><div class="detail-media"><img src="images/uygulama-ortami.jpeg" alt="Moon Light VIP uygulama alanı"><img src="images/bolgesel-incelme-2.jpeg" alt="Vücut bakım uygulamasından detay"></div></article>
+        <article class="detail-row" id="protez"><div class="detail-copy"><div class="eyebrow">05 · Zarif detaylar</div><h2>Protez Tırnak</h2><p>Tırnaklara istenen uzunluk ve formu kazandırmaya yönelik estetik uygulama. Model ve renk seçimi kişisel tarzınıza göre birlikte belirlenir.</p><ul><li>Farklı uzunluk, form ve renk seçenekleri.</li><li>Ellerin daha düzenli ve bakımlı görünümünü destekler.</li><li>Bakım ve yenileme aralıkları hakkında bilgi verilir.</li></ul><a class="btn" href="https://wa.me/905305160343?text=Merhaba%2C%20protez%20t%C4%B1rnak%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Protez tırnak için bilgi alın</a></div><div class="detail-media"><img src="images/protez-tirnak-1.jpeg" alt="Doğal pembe tonlarda protez tırnak uygulaması"><img src="images/protez-tirnak-2.jpeg" alt="Simli pembe protez tırnak tasarımı"></div></article>
+        <article class="detail-row reverse" id="kalici"><div class="detail-copy"><div class="eyebrow">06 · Doğal ifade</div><h2>Kalıcı Makyaj</h2><p>Kaş ve dudak gibi bölgelerde yüz hatlarıyla uyumlu bir görünüm hedefleyen pigment uygulamaları. Renk ve tasarım, kişinin yüz yapısı ve beklentileri doğrultusunda planlanır.</p><ul><li>Kaş görünümünü belirginleştirmeye yardımcı olur.</li><li>Dudaklara daha dengeli bir renk görünümü kazandırmayı hedefler.</li><li>İşlem öncesinde tasarım ve renk seçimi değerlendirilir.</li></ul><a class="btn" href="https://wa.me/905305160343?text=Merhaba%2C%20kal%C4%B1c%C4%B1%20makyaj%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Kalıcı makyaj için bilgi alın</a></div><div class="detail-media"><img src="images/kalici-makyaj-dudak.jpeg" alt="Dudak renklendirme uygulaması"><img src="images/kalici-makyaj-kas.jpeg" alt="Kaş uygulaması"></div></article>
+        <article class="detail-row" id="sac"><div class="detail-copy"><div class="eyebrow">07 · Saç ve saç derisi bakımı</div><h2>Saç Bakımı</h2><p>Saçın ve saç derisinin ihtiyacına göre seçilen bakım ürünleriyle uygulanan destekleyici bakım. Kullanılacak ürünler ve bakım rutini saç yapısına göre değerlendirilir.</p><ul><li>Saçın daha bakımlı ve canlı görünümünü destekler.</li><li>Saç derisi bakımına odaklanan ürün seçenekleri.</li><li>Kişisel ihtiyaca göre bakım önerileri.</li></ul><a class="btn" href="https://wa.me/905305160343?text=Merhaba%2C%20sa%C3%A7%20bak%C4%B1m%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Saç bakımı için bilgi alın</a></div><div class="detail-media"><img src="images/sac-bakimi-serum.jpeg" alt="Saç derisine serum uygulaması"></div></article>
+        <article class="detail-row reverse" id="beyazlatma"><div class="detail-copy"><div class="eyebrow">08 · Ton eşitleme bakımı</div><h2>Cilt ve Bölgesel Beyazlatma</h2><p>Cilt tonu görünümünü daha dengeli hale getirmeyi hedefleyen bakım seçenekleri. Uygulama bölgesi ve kullanılacak yöntem, cilt yapısı ve hassasiyet dikkate alınarak ön görüşmede değerlendirilir.</p><ul><li>Cilt görünümüne yönelik kişisel bakım yaklaşımı.</li><li>Uygulama öncesi bölge ve cilt uygunluğu değerlendirmesi.</li><li>Bakım sonrası öneriler kişiye özel paylaşılır.</li></ul><a class="btn" href="https://wa.me/905305160343?text=Merhaba%2C%20cilt%20ve%20b%C3%B6lgesel%20beyazlatma%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Uygulama için bilgi alın</a></div><div class="detail-media"><img src="images/cilt-bakimi-urunler-1.jpeg" alt="Bakım ürünleri"><img src="images/cilt-bakimi-urunler-2.jpeg" alt="Serum ve bakım ürünleri"></div></article>
+        <p class="disclaimer">Bilgilendirme: Uygulamaların etkisi kişiden kişiye değişebilir. Her işlem herkes için uygun olmayabilir. İşlem öncesi cilt/kişisel uygunluk değerlendirmesi ve uzman görüşü alınması önerilir. Görseller merkezde paylaşılan uygulama ve ürün fotoğraflarıdır.</p>
+      </div>
+    </section>
+
+    <section id="hakkimizda">
+      <div class="section-inner about">
+        <div class="about-art"><img class="about-logo" src="logo-moon-light-vip.webp" alt="Moon Light VIP Güzellik Merkezi logosu"></div>
+        <div class="about-copy">
+          <div class="eyebrow">MOONLIGHT VIP</div>
+          <h2>Güzelliğinize<br><em>Değer Katıyoruz.</em></h2>
+          <p>Moonlight VIP olarak güzellik ve bakım alanında kaliteyi, profesyonelliği ve müşteri memnuniyetini bir araya getiriyoruz.</p>
+          <p>Her danışanımızın kendine özgü ihtiyaç ve beklentileri olduğunun bilinciyle, kişiye özel hizmet anlayışımızı benimsiyoruz. Güzellik ve bakım sektöründeki yenilikleri yakından takip ederek teknolojik gelişmeleri hizmetlerimize entegre ediyor, hijyen ve kalite standartlarından ödün vermeden çalışıyoruz.</p>
+          <p>Uzman kadromuz, özenli hizmet anlayışımız ve konforlu ortamımızla her ziyaretinizde kendinizi özel hissetmenizi amaçlıyoruz.</p>
+          <p>Bizim için güzellik yalnızca görünüş değil, aynı zamanda kendine duyulan güven ve iyi hissetme yolculuğudur.</p>
+          <p>Moonlight VIP’de her detay, kendinize ayırdığınız zamanın değerini hissetmeniz için düşünülür.</p>
+          <p><strong>Moonlight VIP – Kendiniz için en güzel seçim.</strong></p>
+          <a class="textlink" href="#iletisim">Bizimle iletişime geçin</a>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="team-section" id="ekibimiz">
+      <div class="section-inner">
+        <div class="center"><div class="eyebrow">Moon Light VIP kadrosu</div><h2 class="section-title">Uzman Ekibimiz</h2><p class="section-sub">Güzellik ve bakım yolculuğunuzda sizi karşılayan, bilgilendiren ve uygulama süreçlerinde eşlik eden ekibimizle tanışın.</p></div>
+        <div class="team-grid">
+          <article class="team-card"><div class="team-mark">M</div><div class="team-role">Yönetici · Güzellik Uzmanı</div><h3>Melike Ebrar Bacak</h3><p>Uzman estetisyen olarak güzellik ve bakım uygulamalarında danışan ihtiyaçlarını gözetir.</p></article>
+          <article class="team-card"><div class="team-mark">A</div><div class="team-role">Yönetici · Protez Tırnak Uzmanı</div><h3>Aleyna Akar</h3><p>Protez tırnak uygulamalarında kişisel tarz ve tercihlere uygun tasarımlar üzerine çalışır.</p></article>
+          <article class="team-card"><div class="team-mark">O</div><div class="team-role">Halkla İlişkiler Uzmanı · Erkek Estetisyen</div><h3>Onur Ergen</h3><p class="team-desc">Ön görüşmeye gelen danışanlara işlemler hakkında bilgi aktarır, işlem öncesi analiz yapar ve işlem öncesi ile sonrası danışmanlık sağlar.</p></article>
+          <article class="team-card"><div class="team-mark">C</div><div class="team-role">Halkla İlişkiler Personeli</div><h3>Ceyda Akçay</h3><p>Ön görüşmeye gelen danışanlara uygulamalar ve işlem süreçleri hakkında bilgi aktarır.</p></article>
+          <article class="team-card"><div class="team-mark">B</div><div class="team-role">Protez Tırnak Uzmanı</div><h3>Berra Yıldız</h3><p>Protez tırnak uygulamalarında estetik görünüm ve kişisel tercihlere odaklanır.</p></article>
+          <article class="team-card"><div class="team-mark">Ö</div><div class="team-role">Güzellik Uzmanı</div><h3>Özge Sarb</h3><p>Güzellik ve bakım uygulamalarında danışanların ihtiyaçlarına yönelik hizmet sunar.</p></article>
+        </div>
+        <p class="team-note">Uygulama ve danışmanlık süreçleri, her danışanın ihtiyacı ve tercihleri doğrultusunda değerlendirilir.</p>
+      </div>
+    </section>
+
+    <section class="booking" id="ön görüşme">
+      <div class="section-inner booking-layout">
+        <div class="booking-copy"><div class="eyebrow">İlk adımı atın</div><h2>Ön Görüşme<br>talebinizi<br>oluşturun.</h2><p>Formu doldurun, bilgileriniz WhatsApp üzerinden merkezimize iletilsin. Ekibimiz sizinle iletişime geçerek hizmet ve uygunluk hakkında bilgi versin. Kesin randevunuz, ön görüşme sonrasında merkezimiz tarafından oluşturulur.</p><div class="booking-details">✦ Fiyat bilgisi için bizi arayabilirsiniz<br>✦ Kesin randevunuz görüşme sonrasında merkezimiz tarafından oluşturulur<br>✦ Kütahya Merkez</div></div>
+        <form id="bookingForm">
+          <div class="form-grid">
+            <div class="field"><label for="name">Ad Soyad *</label><input id="name" name="name" required placeholder="Adınız ve soyadınız"></div>
+            <div class="field"><label for="phone">Telefon *</label><input id="phone" name="phone" required type="tel" placeholder="05XX XXX XX XX"></div>
+            <div class="field full"><label for="service">Hizmet seçimi *</label><select id="service" name="service" required><option value="">Hizmet seçiniz</option><option>Lazer Epilasyon</option><option>Cilt Bakımı</option><option>Bölgesel İncelme</option><option>G5 Masajı</option><option>Protez Tırnak</option><option>Kalıcı Makyaj</option><option>Saç Bakımı</option><option>Cilt ve Bölgesel Beyazlatma</option><option>Diğer / Bilgi almak istiyorum</option></select></div>
+            <div class="field"><label for="date">Tercih edilen görüşme tarihi</label><input id="date" name="date" type="date"></div>
+            <div class="field"><label for="time">Tercih edilen görüşme saati</label><select id="time" name="time"><option value="">Saat seçiniz</option><option>10:00 - 12:00</option><option>12:00 - 14:00</option><option>14:00 - 16:00</option><option>16:00 - 18:00</option><option>Esneğim</option></select></div>
+            <div class="field full"><label for="note">Notunuz (isteğe bağlı)</label><textarea id="note" name="note" placeholder="Eklemek istediğiniz bir not varsa yazabilirsiniz."></textarea></div>
+          </div>
+          <p class="form-foot">Gönder butonuna bastığınızda WhatsApp açılır ve ön görüşme talebiniz mesaj olarak hazırlanır. Mesajı göndermeniz gerekir. Kesin randevunuz merkezimiz tarafından oluşturulduğunda netleşir.</p>
+          <button class="btn submit" type="submit">WhatsApp'tan Ön Görüşme Talebi Gönder</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="contact" id="iletisim">
+      <div class="section-inner">
+        <div class="center"><div class="eyebrow">Bize ulaşın</div><h2 class="section-title">Sizi bekliyoruz.</h2><p class="section-sub">Sorularınız, hizmet detayları ve ön görüşme talepleriniz için bizimle iletişime geçin.</p></div>
+        <div class="contact-grid">
+          <a class="contact-card" href="tel:+905305160343"><span>Telefon</span><strong>0530 516 03 43</strong><p>Hemen arayın</p></a>
+          <a class="contact-card" href="https://wa.me/905305160343" target="_blank" rel="noopener"><span>WhatsApp</span><strong>Mesaj Gönderin</strong><p>Bilgi ve ön görüşme talepleri</p></a>
+          <a class="contact-card" href="https://www.google.com/maps/search/?api=1&query=Alipa%C5%9Fa%20%C3%9Cbey%20Sokak%20No%3A16%2043020%20K%C3%BCtahya" target="_blank" rel="noopener"><span>Adres</span><strong>Kütahya Merkez</strong><p>Alipaşa, Üçbey Sokak No: 16, 43020</p></a>
+          <a class="contact-card" href="https://www.instagram.com/moonlighttvip/" target="_blank" rel="noopener"><span>Instagram</span><strong>@moonlighttvip</strong><p>Bizi Instagram’da takip edin</p></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="footer-inner"><div class="footer-brand">MOON LIGHT <span style="color:#c5a486">☾</span></div><div class="footer-small">VIP GÜZELLİK MERKEZİ · KÜTAHYA</div><a class="footer-small" href="https://www.instagram.com/moonlighttvip/" target="_blank" rel="noopener">Instagram: @moonlighttvip</a><div class="footer-small">© <span id="year"></span> Moon Light Beauty Center</div></div></footer>
+  <a class="wa" href="https://wa.me/905305160343" target="_blank" rel="noopener">WhatsApp ile ulaşın</a>
+
+  <script>
+    const dateInput = document.getElementById('date');
+    const today = new Date();
+    const localToday = new Date(today.getTime() - today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+    dateInput.min = localToday;
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const heroVideo = document.getElementById('heroVideo');
+    const soundToggle = document.getElementById('soundToggle');
+    soundToggle.addEventListener('click', function(){
+      heroVideo.muted = !heroVideo.muted;
+      soundToggle.textContent = heroVideo.muted ? 'Sesi aç' : 'Sesi kapat';
+      soundToggle.setAttribute('aria-label', heroVideo.muted ? 'Videonun sesini aç' : 'Videonun sesini kapat');
+    });
+    document.getElementById('bookingForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      if(!this.reportValidity()) return;
+      const data = new FormData(this);
+      const message = [
+        'Merhaba Moon Light Beauty Center, hizmetleriniz hakkında bilgi almak ve ön görüşme yapmak istiyorum.',
+        '',
+        'Ad Soyad: ' + data.get('name'),
+        'Telefon: ' + data.get('phone'),
+        'Hizmet: ' + data.get('service'),
+        'Tercih edilen görüşme tarihi: ' + (data.get('date') || 'Belirtilmedi'),
+        'Tercih edilen görüşme saati: ' + (data.get('time') || 'Belirtilmedi'),
+        'Not: ' + (data.get('note') || 'Yok'),
+        '',
+        'Hizmet hakkında bilgi almak ve ön görüşme yapmak istiyorum.'
+      ].join('\n');
+      window.open('https://wa.me/905305160343?text=' + encodeURIComponent(message), '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>
